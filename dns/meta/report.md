@@ -1,6 +1,6 @@
 # Meta DNS Maintenance Report
 
-Generated: `2026-12-03T11:57:54Z`
+Generated: `2026-12-04T08:45:56Z`
 
 ## DNS lifecycle
 
@@ -39,12 +39,12 @@ Average stability: **96.4%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `msgin-regional.vvv.facebook.com` | dead | `2026-08-27T00:00:46Z` | 314 | TIMEOUT | 173.252.82.250 | 0.0 | 28 |
-| `smtpin.vvv.facebook.com` | dead | `2026-08-21T08:46:23Z` | 337 | TIMEOUT | 173.252.87.251, 66.220.149.251 | 0.0 | 28 |
+| `msgin-regional.vvv.facebook.com` | dead | `2026-08-27T00:00:46Z` | 315 | TIMEOUT | 173.252.82.250, 66.220.149.251 | 0.0 | 27 |
+| `smtpin.vvv.facebook.com` | dead | `2026-08-21T08:46:23Z` | 338 | TIMEOUT | 173.252.82.250, 66.220.149.251 | 0.0 | 27 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-03T11:57:54Z`
+Discovery state updated: `2026-12-04T08:45:56Z`
 
 ## Notes
 
