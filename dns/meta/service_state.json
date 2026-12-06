@@ -5,7 +5,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 301,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -17,22 +17,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 301,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 301,
-          "ip": "57.144.198.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 301,
@@ -232,20 +216,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 301,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "alpha.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.230.141",
+        "57.145.20.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -254,7 +247,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 400,
-          "ip": "57.144.216.146",
+          "ip": "57.144.104.146",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -266,22 +259,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 400,
-          "ip": "57.144.204.146",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 400,
-          "ip": "57.144.22.146",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 400,
@@ -481,20 +458,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 400,
+          "ip": "57.144.104.146",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "alpha.intern.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.146",
-        "57.144.26.146"
+        "57.144.104.146",
+        "57.144.200.146",
+        "57.144.230.146"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -503,7 +489,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 404,
-          "ip": "57.144.216.192",
+          "ip": "57.144.104.192",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -515,22 +501,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 404,
-          "ip": "57.144.204.192",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 404,
-          "ip": "57.144.198.192",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 404,
@@ -730,20 +700,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 404,
+          "ip": "57.144.104.192",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "api.instagram.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.192",
-        "57.144.26.192"
+        "57.144.104.192",
+        "57.144.218.192",
+        "57.144.230.192"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -752,7 +731,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 404,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -764,22 +743,6 @@
       "failure_since": null,
       "first_seen": "2026-09-14T15:12:27Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 404,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 404,
-          "ip": "57.144.22.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 404,
@@ -979,20 +942,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 404,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "apps.fbsbx.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.20.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1001,7 +973,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 301,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -1013,22 +985,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 301,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 301,
-          "ip": "57.144.198.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 301,
@@ -1228,20 +1184,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 301,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "beta.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.218.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1250,7 +1215,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 400,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -1262,22 +1227,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T09:10:25Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 400,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 400,
-          "ip": "57.144.22.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 400,
@@ -1477,20 +1426,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 400,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "beta.facebook.net",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.230.141",
+        "57.145.20.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1499,7 +1457,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 204,
-          "ip": "57.144.216.128",
+          "ip": "57.144.104.128",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -1511,22 +1469,6 @@
       "failure_since": null,
       "first_seen": "2026-09-14T15:12:27Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 204,
-          "ip": "57.144.204.128",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 204,
-          "ip": "57.144.22.128",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 204,
@@ -1726,19 +1668,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 204,
+          "ip": "57.144.104.128",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "cdn.fbsbx.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.128"
+        "57.144.104.128",
+        "57.144.200.128",
+        "57.144.230.128"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1746,7 +1698,7 @@
       "attempts": [
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
-          "ip": "57.144.217.161",
+          "ip": "57.144.105.161",
           "port": 443,
           "status": "TLS_OK",
           "tls_version": "TLSv1.3"
@@ -1758,20 +1710,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T09:10:25Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "ip": "57.144.205.161",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "TLS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "ip": "57.144.199.161",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "TLS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "ip": "57.144.195.161",
@@ -1946,20 +1884,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "TLS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "ip": "57.144.105.161",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "TLS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "cloud.x2p.facebook.net",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.217.161",
-        "57.144.27.161"
+        "57.144.105.161",
+        "57.144.21.161",
+        "57.144.231.161"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1968,7 +1914,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 302,
-          "ip": "57.144.216.128",
+          "ip": "57.144.104.128",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -1980,22 +1926,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 302,
-          "ip": "57.144.204.128",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 302,
-          "ip": "57.144.22.128",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 302,
@@ -2195,20 +2125,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 302,
+          "ip": "57.144.104.128",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "connect.facebook.net",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.128",
-        "57.144.26.128"
+        "57.144.104.128",
+        "57.144.218.128",
+        "57.144.230.128"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2217,7 +2156,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 400,
-          "ip": "57.144.216.146",
+          "ip": "57.144.104.146",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -2229,22 +2168,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 400,
-          "ip": "57.144.204.146",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 400,
-          "ip": "57.144.198.146",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 400,
@@ -2444,20 +2367,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 400,
+          "ip": "57.144.104.146",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "cstools.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.146",
-        "57.144.26.146"
+        "57.144.104.146",
+        "57.144.200.146",
+        "57.144.230.146"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2478,22 +2410,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T09:10:25Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 404,
-          "ip": "34.102.239.211",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 404,
-          "ip": "34.102.239.211",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 404,
@@ -2693,20 +2609,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 404,
+          "ip": "34.102.239.211",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "email.user-research.whatsapp.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
         "34.102.239.211",
         "34.110.180.34"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2715,7 +2639,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 404,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -2727,22 +2651,6 @@
       "failure_since": null,
       "first_seen": "2026-09-14T15:12:27Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 404,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 404,
-          "ip": "57.144.198.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 404,
@@ -2942,20 +2850,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 404,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "embed.fbsbx.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.218.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2964,7 +2881,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 400,
-          "ip": "57.144.216.146",
+          "ip": "57.144.104.146",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -2976,22 +2893,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 400,
-          "ip": "57.144.204.146",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 400,
-          "ip": "57.144.22.146",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 400,
@@ -3191,19 +3092,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 400,
+          "ip": "57.144.104.146",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "extern.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.146"
+        "57.144.104.146",
+        "57.144.230.146",
+        "57.145.20.146"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3212,7 +3123,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 301,
-          "ip": "57.144.216.1",
+          "ip": "57.144.104.1",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -3224,22 +3135,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 301,
-          "ip": "57.144.204.1",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 301,
-          "ip": "57.144.22.1",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 301,
@@ -3439,20 +3334,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 301,
+          "ip": "57.144.104.1",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.1",
-        "57.144.26.1"
+        "57.144.104.1",
+        "57.144.218.1",
+        "57.144.230.1"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3461,7 +3365,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -3473,22 +3377,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.22.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -3688,20 +3576,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "fb.alpha.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.218.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3710,7 +3607,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -3722,22 +3619,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.198.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -3937,20 +3818,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "fb.beta.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.218.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3959,7 +3849,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -3971,22 +3861,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.198.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -4186,19 +4060,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "fb.m.alpha.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141"
+        "57.144.104.141",
+        "57.144.218.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4207,7 +4091,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 404,
-          "ip": "57.144.216.1",
+          "ip": "57.144.104.1",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -4219,22 +4103,6 @@
       "failure_since": null,
       "first_seen": "2026-09-14T15:12:27Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 404,
-          "ip": "57.144.204.1",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 404,
-          "ip": "57.144.198.1",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 404,
@@ -4434,20 +4302,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 404,
+          "ip": "57.144.104.1",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "fbsbx.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.1",
-        "57.144.26.1"
+        "57.144.104.1",
+        "57.144.230.1",
+        "57.145.20.1"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4456,7 +4333,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 400,
-          "ip": "57.144.216.141",
+          "ip": "157.240.254.12",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -4468,22 +4345,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 400,
-          "ip": "57.144.216.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 400,
-          "ip": "57.144.22.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 400,
@@ -4683,20 +4544,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 400,
+          "ip": "157.240.254.12",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "graph.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "157.240.254.12",
+        "57.144.104.141",
+        "57.144.20.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4717,22 +4587,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 302,
-          "ip": "173.252.95.252",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 302,
-          "ip": "173.252.95.252",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 302,
@@ -4932,20 +4786,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 302,
+          "ip": "173.252.95.252",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "h.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
         "173.252.95.252",
         "66.220.149.254"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4954,7 +4816,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 301,
-          "ip": "57.144.216.34",
+          "ip": "57.144.104.34",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -4966,22 +4828,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 301,
-          "ip": "57.144.204.34",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 301,
-          "ip": "57.144.198.34",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 301,
@@ -5181,13 +5027,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 301,
+          "ip": "57.144.104.34",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "instagram.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": {
         "at": "2026-11-11T22:12:10Z",
         "attempts": [
@@ -5210,11 +5064,12 @@
         "type": "TIMEOUT"
       },
       "last_ipv4": [
-        "57.144.216.34",
-        "57.144.26.34"
+        "57.144.104.34",
+        "57.144.194.34",
+        "57.144.230.34"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5223,7 +5078,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 302,
-          "ip": "57.144.216.146",
+          "ip": "57.144.104.146",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -5235,22 +5090,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 302,
-          "ip": "57.144.204.146",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 302,
-          "ip": "57.144.22.146",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 302,
@@ -5450,20 +5289,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 302,
+          "ip": "57.144.104.146",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "intern.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.146",
-        "57.144.26.146"
+        "57.144.104.146",
+        "57.144.218.146",
+        "57.144.230.146"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5472,7 +5320,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 302,
-          "ip": "57.144.216.134",
+          "ip": "57.144.104.134",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -5484,22 +5332,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 302,
-          "ip": "57.144.204.134",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 302,
-          "ip": "57.144.22.134",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 302,
@@ -5699,20 +5531,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 302,
+          "ip": "57.144.104.134",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "internmc.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.134",
-        "57.144.26.134"
+        "57.144.104.134",
+        "57.144.218.134",
+        "57.144.230.134"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5721,7 +5562,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 301,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -5733,22 +5574,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 301,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 301,
-          "ip": "57.144.22.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 301,
@@ -5948,20 +5773,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 301,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "latest.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.230.141",
+        "57.145.20.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5970,7 +5804,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -5982,22 +5816,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.22.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -6197,19 +6015,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "m.alpha.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141"
+        "57.144.104.141",
+        "57.144.218.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6218,7 +6046,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -6230,22 +6058,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.198.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -6445,20 +6257,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "m.beta.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.20.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6467,7 +6288,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.1",
+          "ip": "57.144.104.1",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -6479,22 +6300,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.1",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.22.1",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -6694,20 +6499,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.1",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "m.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.1",
-        "57.144.26.1"
+        "57.144.104.1",
+        "57.144.230.1",
+        "57.145.20.1"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6716,7 +6530,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 302,
-          "ip": "57.144.216.146",
+          "ip": "57.144.104.146",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -6728,22 +6542,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 302,
-          "ip": "57.144.204.146",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 302,
-          "ip": "57.144.22.146",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 302,
@@ -6943,19 +6741,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 302,
+          "ip": "57.144.104.146",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "m.intern.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.146"
+        "57.144.104.146",
+        "57.144.200.146",
+        "57.144.230.146"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6964,7 +6772,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 302,
-          "ip": "57.144.216.134",
+          "ip": "57.144.104.134",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -6976,22 +6784,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 302,
-          "ip": "57.144.204.134",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 302,
-          "ip": "57.144.198.134",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 302,
@@ -7191,20 +6983,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 302,
+          "ip": "57.144.104.134",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "m.internmc.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.134",
-        "57.144.26.134"
+        "57.144.104.134",
+        "57.144.218.134",
+        "57.144.230.134"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7225,22 +7026,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T09:10:25Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "163.114.130.19",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "163.114.132.19",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -7440,19 +7225,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "163.114.130.19",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "mirror.facebook.net",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "163.114.130.19"
+        "163.114.130.19",
+        "163.114.132.19"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7477,28 +7271,12 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 319,
+      "consecutive_failures": 320,
       "ever_alive": false,
-      "failure_observations": 319,
+      "failure_observations": 320,
       "failure_since": "2026-08-27T00:00:46Z",
       "first_seen": "2026-08-27T00:00:46Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "result": "FAILURE",
@@ -7698,15 +7476,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 27,
-      "history_samples": 27,
+      "history_failures": 26,
+      "history_samples": 26,
       "history_successes": 0,
       "hostname": "msgin-regional.vvv.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": {
-        "at": "2026-12-05T22:26:55Z",
+        "at": "2026-12-06T12:28:45Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -7747,7 +7533,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -7759,22 +7545,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.22.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -7974,20 +7744,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "p.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.218.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7996,7 +7775,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 302,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -8008,22 +7787,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 302,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 302,
-          "ip": "57.144.198.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 302,
@@ -8223,20 +7986,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 302,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "payments.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.230.141",
+        "57.145.20.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8245,7 +8017,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 301,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -8257,22 +8029,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 301,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 301,
-          "ip": "57.144.22.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 301,
@@ -8472,20 +8228,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 301,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "prod.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.218.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8494,7 +8259,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 404,
-          "ip": "57.144.217.129",
+          "ip": "57.144.105.129",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -8506,22 +8271,6 @@
       "failure_since": null,
       "first_seen": "2026-08-22T14:51:26Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 404,
-          "ip": "57.144.205.129",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 404,
-          "ip": "57.144.199.129",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 404,
@@ -8721,20 +8470,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 404,
+          "ip": "57.144.105.129",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "registry.x2p.facebook.net",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.217.129",
-        "57.144.27.129"
+        "57.144.105.129",
+        "57.144.21.129",
+        "57.144.231.129"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8743,7 +8501,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.139",
+          "ip": "57.144.104.139",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -8755,22 +8513,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.198.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -8970,19 +8712,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.139",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "secure.alpha.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.139"
+        "57.144.104.139",
+        "57.144.218.139",
+        "57.144.230.139"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8991,7 +8743,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.139",
+          "ip": "57.144.104.139",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -9003,22 +8755,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.198.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -9218,20 +8954,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.139",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "secure.beta.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.139",
-        "57.144.26.139"
+        "57.144.104.139",
+        "57.144.20.139",
+        "57.144.230.139"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -9240,7 +8985,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.139",
+          "ip": "57.144.104.139",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -9252,22 +8997,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.198.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -9467,20 +9196,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.139",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "secure.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.139",
-        "57.144.26.139"
+        "57.144.104.139",
+        "57.144.200.139",
+        "57.144.230.139"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -9489,7 +9227,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 307,
-          "ip": "57.144.216.134",
+          "ip": "57.144.104.134",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -9501,22 +9239,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 307,
-          "ip": "57.144.204.134",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 307,
-          "ip": "57.144.198.134",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 307,
@@ -9716,19 +9438,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 307,
+          "ip": "57.144.104.134",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "secure.intern.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.134"
+        "57.144.104.134",
+        "57.144.218.134",
+        "57.144.230.134"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -9737,7 +9469,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 400,
-          "ip": "57.144.216.134",
+          "ip": "57.144.104.134",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -9749,22 +9481,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 400,
-          "ip": "57.144.204.134",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 400,
-          "ip": "57.144.22.134",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 400,
@@ -9964,20 +9680,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 400,
+          "ip": "57.144.104.134",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "secure.internmc.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.134",
-        "57.144.26.134"
+        "57.144.104.134",
+        "57.144.200.134",
+        "57.144.230.134"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -9986,7 +9711,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.139",
+          "ip": "57.144.104.139",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -9998,22 +9723,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.198.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -10213,19 +9922,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.139",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "secure.latest.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.139"
+        "57.144.104.139",
+        "57.144.230.139",
+        "57.145.20.139"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -10234,7 +9953,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.139",
+          "ip": "57.144.104.139",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -10246,22 +9965,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.198.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -10461,19 +10164,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.139",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "secure.prod.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.139"
+        "57.144.104.139",
+        "57.144.218.139",
+        "57.144.230.139"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -10482,7 +10195,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.139",
+          "ip": "57.144.104.139",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -10494,22 +10207,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.198.139",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -10709,19 +10406,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.139",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "secure.trunkstable.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.139"
+        "57.144.104.139",
+        "57.144.20.139",
+        "57.144.230.139"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -10730,7 +10437,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.131",
+          "ip": "57.144.104.131",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -10742,22 +10449,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.131",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.198.131",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -10957,20 +10648,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.131",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "shortwave.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.131",
-        "57.144.26.131"
+        "57.144.104.131",
+        "57.144.20.131",
+        "57.144.230.131"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -10978,39 +10678,23 @@
       "attempts": [
         {
           "detail": "timed out",
-          "ip": "173.252.87.251",
+          "ip": "173.252.82.250",
           "port": 443,
           "status": "TIMEOUT"
         },
         {
           "detail": "timed out",
-          "ip": "66.220.149.251",
+          "ip": "173.252.87.251",
           "port": 443,
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 342,
+      "consecutive_failures": 343,
       "ever_alive": false,
-      "failure_observations": 342,
+      "failure_observations": 343,
       "failure_since": "2026-08-21T08:46:23Z",
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "result": "FAILURE",
-          "statuses": [
-            "TIMEOUT"
-          ],
-          "type": "TIMEOUT"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "result": "FAILURE",
@@ -11210,25 +10894,33 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 27,
-      "history_samples": 27,
+      "history_failures": 26,
+      "history_samples": 26,
       "history_successes": 0,
       "hostname": "smtpin.vvv.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": {
-        "at": "2026-12-05T22:26:55Z",
+        "at": "2026-12-06T12:28:45Z",
         "attempts": [
           {
             "detail": "timed out",
-            "ip": "173.252.87.251",
+            "ip": "173.252.82.250",
             "port": 443,
             "status": "TIMEOUT"
           },
           {
             "detail": "timed out",
-            "ip": "66.220.149.251",
+            "ip": "173.252.87.251",
             "port": 443,
             "status": "TIMEOUT"
           }
@@ -11239,8 +10931,8 @@
         "type": "TIMEOUT"
       },
       "last_ipv4": [
-        "173.252.87.251",
-        "66.220.149.251"
+        "173.252.82.250",
+        "173.252.87.251"
       ],
       "last_result": "FAILURE",
       "last_success": null,
@@ -11252,7 +10944,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -11264,22 +10956,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T09:10:25Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.22.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -11479,19 +11155,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "socialplugin.facebook.net",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141"
+        "57.144.104.141",
+        "57.144.194.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -11500,7 +11186,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 301,
-          "ip": "57.144.216.141",
+          "ip": "57.144.104.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -11512,22 +11198,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 301,
-          "ip": "57.144.204.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 301,
-          "ip": "57.144.22.141",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 301,
@@ -11727,20 +11397,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 301,
+          "ip": "57.144.104.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "trunkstable.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.141",
-        "57.144.26.141"
+        "57.144.104.141",
+        "57.144.218.141",
+        "57.144.230.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -11749,7 +11428,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 401,
-          "ip": "57.144.217.129",
+          "ip": "57.144.105.129",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -11761,22 +11440,6 @@
       "failure_since": null,
       "first_seen": "2026-10-15T07:41:37Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 401,
-          "ip": "57.144.205.129",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 401,
-          "ip": "57.144.199.129",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 401,
@@ -11976,13 +11639,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 401,
+          "ip": "57.144.105.129",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "vault.x2p.facebook.net",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": {
         "at": "2026-10-19T15:49:38Z",
         "attempts": [
@@ -11999,11 +11670,12 @@
         "type": "TLS_CERT_ERROR"
       },
       "last_ipv4": [
-        "57.144.217.129",
-        "57.144.27.129"
+        "57.144.105.129",
+        "57.144.195.129",
+        "57.144.231.129"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -12012,7 +11684,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 401,
-          "ip": "57.144.217.129",
+          "ip": "57.144.105.129",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -12024,22 +11696,6 @@
       "failure_since": null,
       "first_seen": "2026-10-15T07:41:37Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 401,
-          "ip": "57.144.205.129",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 401,
-          "ip": "57.144.199.129",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 401,
@@ -12239,13 +11895,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 401,
+          "ip": "57.144.105.129",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "vaulthosted.x2p.facebook.net",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": {
         "at": "2026-10-19T15:49:38Z",
         "attempts": [
@@ -12262,11 +11926,12 @@
         "type": "TLS_CERT_ERROR"
       },
       "last_ipv4": [
-        "57.144.217.129",
-        "57.144.27.129"
+        "57.144.105.129",
+        "57.144.219.129",
+        "57.144.231.129"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -12275,7 +11940,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 302,
-          "ip": "57.144.217.32",
+          "ip": "57.144.105.32",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -12287,22 +11952,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 302,
-          "ip": "57.144.205.32",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 302,
-          "ip": "57.144.199.32",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 302,
@@ -12502,20 +12151,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 302,
+          "ip": "57.144.105.32",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "wa.me",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.217.32",
-        "57.144.27.32"
+        "57.144.105.32",
+        "57.144.219.32",
+        "57.144.231.32"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -12524,7 +12182,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.217.32",
+          "ip": "57.144.105.32",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -12536,22 +12194,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.205.32",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.23.32",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -12751,19 +12393,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.105.32",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "web.whatsapp.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.217.32"
+        "57.144.105.32",
+        "57.144.231.32",
+        "57.145.21.32"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -12772,7 +12424,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 302,
-          "ip": "57.144.217.32",
+          "ip": "57.144.105.32",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -12784,22 +12436,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 302,
-          "ip": "57.144.205.32",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 302,
-          "ip": "57.144.199.32",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 302,
@@ -12999,20 +12635,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 302,
+          "ip": "57.144.105.32",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "whatsapp.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.217.32",
-        "57.144.27.32"
+        "57.144.105.32",
+        "57.144.219.32",
+        "57.144.231.32"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -13021,7 +12666,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.1",
+          "ip": "57.144.104.1",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -13033,22 +12678,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.216.1",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.22.1",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -13248,19 +12877,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.1",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "www.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.1"
+        "57.144.104.1",
+        "57.144.20.1",
+        "57.144.204.1"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -13269,7 +12908,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.216.34",
+          "ip": "57.144.104.34",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -13281,22 +12920,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.204.34",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.22.34",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -13496,20 +13119,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.104.34",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "www.instagram.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.34",
-        "57.144.26.34"
+        "57.144.104.34",
+        "57.144.230.34",
+        "57.145.20.34"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -13518,7 +13150,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 200,
-          "ip": "57.144.217.32",
+          "ip": "57.144.105.32",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -13530,22 +13162,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 200,
-          "ip": "57.144.205.32",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 200,
-          "ip": "57.144.199.32",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 200,
@@ -13745,19 +13361,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 200,
+          "ip": "57.144.105.32",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "www.whatsapp.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.217.32"
+        "57.144.105.32",
+        "57.144.219.32",
+        "57.144.231.32"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -13766,7 +13392,7 @@
         {
           "cipher": "TLS_CHACHA20_POLY1305_SHA256",
           "http_status": 301,
-          "ip": "57.144.216.6",
+          "ip": "57.144.104.6",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -13778,22 +13404,6 @@
       "failure_since": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "history": [
-        {
-          "at": "2026-11-22T01:31:25Z",
-          "http_status": 301,
-          "ip": "57.144.204.6",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
-        {
-          "at": "2026-11-22T11:53:52Z",
-          "http_status": 301,
-          "ip": "57.144.198.6",
-          "result": "ALIVE",
-          "tls_version": "TLSv1.3",
-          "type": "HTTPS_OK"
-        },
         {
           "at": "2026-11-22T21:10:55Z",
           "http_status": 301,
@@ -13993,24 +13603,33 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-06T12:28:45Z",
+          "http_status": 301,
+          "ip": "57.144.104.6",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 27,
-      "history_successes": 27,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "z.facebook.com",
-      "last_check": "2026-12-05T22:26:55Z",
+      "last_check": "2026-12-06T12:28:45Z",
       "last_failure": null,
       "last_ipv4": [
-        "57.144.216.6",
-        "57.144.26.6"
+        "57.144.104.6",
+        "57.144.20.6",
+        "57.144.230.6"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-05T22:26:55Z",
+      "last_success": "2026-12-06T12:28:45Z",
       "stability_score": 100.0,
       "status": "alive"
     }
   },
-  "updated_at": "2026-12-05T22:26:55Z",
+  "updated_at": "2026-12-06T12:28:45Z",
   "version": 3
 }
