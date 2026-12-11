@@ -167,15 +167,15 @@
     {
       "active_cycles": 58,
       "candidate_id": "e419eecc06de0b5991e468863485e0e7695b93d73dbf7c4414b3363fc4d66592",
-      "current_presence": true,
-      "current_routing_status": "expired",
+      "current_presence": false,
+      "current_routing_status": "absent",
       "first_observed": "2026-08-29T19:36:36Z",
       "hostname": "connect.facebook.net",
       "id_version": 1,
       "last_external_at": "2026-12-05T11:15:40Z",
       "last_observed": "2026-12-05T11:30:30Z",
       "observation_count": 71,
-      "presence_cycles": 16323,
+      "presence_cycles": 16344,
       "reactivation_count": 19,
       "seen_dates": [
         "2026-08-29",
@@ -314,18 +314,18 @@
       "suffix": "instagram.com"
     },
     {
-      "active_cycles": 150,
+      "active_cycles": 152,
       "candidate_id": "4c687cb9a6f1471ae5dadcc1bcb79580d0c10e1b9ce3a710ddcbe83ebece7d65",
       "current_presence": true,
       "current_routing_status": "expired",
       "first_observed": "2026-08-29T19:36:36Z",
       "hostname": "graph.facebook.com",
       "id_version": 1,
-      "last_external_at": "2026-12-05T18:42:25Z",
-      "last_observed": "2026-12-05T18:45:00Z",
-      "observation_count": 132,
-      "presence_cycles": 28752,
-      "reactivation_count": 26,
+      "last_external_at": "2026-12-11T19:36:49Z",
+      "last_observed": "2026-12-11T19:37:38Z",
+      "observation_count": 133,
+      "presence_cycles": 28801,
+      "reactivation_count": 27,
       "seen_dates": [
         "2026-08-29",
         "2026-09-01",
@@ -361,7 +361,8 @@
         "2026-11-22",
         "2026-11-26",
         "2026-11-28",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "state": "observed",
       "suffix": "facebook.com"
@@ -598,15 +599,15 @@
     {
       "active_cycles": 92,
       "candidate_id": "622b6d5d27a5ca33e178e6e7a27cf09513171101d1c19c9d695f9cbfbd919490",
-      "current_presence": true,
-      "current_routing_status": "expired",
+      "current_presence": false,
+      "current_routing_status": "absent",
       "first_observed": "2026-08-29T19:36:36Z",
       "hostname": "www.facebook.com",
       "id_version": 1,
       "last_external_at": "2026-12-05T20:47:52Z",
       "last_observed": "2026-12-05T20:57:00Z",
       "observation_count": 101,
-      "presence_cycles": 24946,
+      "presence_cycles": 24967,
       "reactivation_count": 26,
       "seen_dates": [
         "2026-08-29",
@@ -704,8 +705,8 @@
       "suffix": "facebook.com"
     }
   ],
-  "content_hash": "9a4b913b1aaec98dfa52792f652399e7b485975f89eae4e11819dd7ffa936ce0",
-  "generated_at": "2026-12-11T15:53:08Z",
+  "content_hash": "b9cb51d9d5302c6de5c3f383a3e15baf5e7248c146823b99cf7b61c64a3b50f4",
+  "generated_at": "2026-12-11T21:55:49Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
