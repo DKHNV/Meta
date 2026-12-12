@@ -314,7 +314,7 @@
       "suffix": "instagram.com"
     },
     {
-      "active_cycles": 152,
+      "active_cycles": 153,
       "candidate_id": "4c687cb9a6f1471ae5dadcc1bcb79580d0c10e1b9ce3a710ddcbe83ebece7d65",
       "current_presence": true,
       "current_routing_status": "expired",
@@ -324,7 +324,7 @@
       "last_external_at": "2026-12-11T19:36:49Z",
       "last_observed": "2026-12-11T19:37:38Z",
       "observation_count": 133,
-      "presence_cycles": 28872,
+      "presence_cycles": 28942,
       "reactivation_count": 27,
       "seen_dates": [
         "2026-08-29",
@@ -597,18 +597,18 @@
       "suffix": "facebook.com"
     },
     {
-      "active_cycles": 92,
+      "active_cycles": 97,
       "candidate_id": "622b6d5d27a5ca33e178e6e7a27cf09513171101d1c19c9d695f9cbfbd919490",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "expired",
       "first_observed": "2026-08-29T19:36:36Z",
       "hostname": "www.facebook.com",
       "id_version": 1,
-      "last_external_at": "2026-12-05T20:47:52Z",
-      "last_observed": "2026-12-05T20:57:00Z",
-      "observation_count": 101,
-      "presence_cycles": 24967,
-      "reactivation_count": 26,
+      "last_external_at": "2026-12-12T07:44:13Z",
+      "last_observed": "2026-12-12T07:48:18Z",
+      "observation_count": 106,
+      "presence_cycles": 25000,
+      "reactivation_count": 27,
       "seen_dates": [
         "2026-08-29",
         "2026-09-02",
@@ -641,7 +641,8 @@
         "2026-11-22",
         "2026-11-26",
         "2026-11-28",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-12"
       ],
       "state": "observed",
       "suffix": "facebook.com"
@@ -705,8 +706,8 @@
       "suffix": "facebook.com"
     }
   ],
-  "content_hash": "9676887485b6acf9a45c8de847b38322fb2b41843527c40a94c01ace808c0be7",
-  "generated_at": "2026-12-12T03:58:38Z",
+  "content_hash": "47fd4e1e465da8a4ceb88fe5ffb9897b0debcc71794e141c755ef7d3d61aeaf6",
+  "generated_at": "2026-12-12T09:55:48Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
