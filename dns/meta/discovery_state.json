@@ -4,55 +4,55 @@
       "cdninstagram.com": {
         "after": 18690253320,
         "caught_up": true,
-        "last_poll": "2026-12-11T11:05:47Z"
+        "last_poll": "2026-12-12T07:48:21Z"
       },
       "facebook.com": {
-        "after": 18947342051,
+        "after": 18963721421,
         "caught_up": false,
-        "last_poll": "2026-12-11T11:05:47Z"
+        "last_poll": "2026-12-12T07:48:21Z"
       },
       "facebook.net": {
-        "after": 18944509374,
+        "after": 18965347956,
         "caught_up": false,
-        "last_poll": "2026-12-11T11:05:47Z"
+        "last_poll": "2026-12-12T07:48:21Z"
       },
       "fbcdn.com": {
         "after": null,
         "caught_up": true,
-        "last_poll": "2026-12-11T11:05:47Z"
+        "last_poll": "2026-12-12T07:48:21Z"
       },
       "fbcdn.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-11T11:05:47Z"
+        "last_poll": "2026-12-12T07:48:21Z"
       },
       "fbsbx.com": {
         "after": 18941564012,
-        "caught_up": false,
-        "last_poll": "2026-12-11T11:05:47Z"
+        "caught_up": true,
+        "last_poll": "2026-12-12T07:48:21Z"
       },
       "instagram.com": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-11T11:05:47Z"
+        "last_poll": "2026-12-12T07:48:21Z"
       },
       "wa.me": {
         "after": 18924546020,
         "caught_up": true,
-        "last_poll": "2026-12-11T11:05:47Z"
+        "last_poll": "2026-12-12T07:48:21Z"
       },
       "whatsapp.com": {
-        "after": 18944506418,
+        "after": 18965312130,
         "caught_up": false,
-        "last_poll": "2026-12-11T11:05:47Z"
+        "last_poll": "2026-12-12T07:48:21Z"
       },
       "whatsapp.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-11T11:05:47Z"
+        "last_poll": "2026-12-12T07:48:21Z"
       }
     }
   },
-  "updated_at": "2026-12-11T11:05:47Z",
+  "updated_at": "2026-12-12T07:48:21Z",
   "version": 2
 }
