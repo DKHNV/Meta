@@ -4,55 +4,55 @@
       "cdninstagram.com": {
         "after": 18690253320,
         "caught_up": true,
-        "last_poll": "2026-12-13T18:19:03Z"
+        "last_poll": "2026-12-14T09:39:08Z"
       },
       "facebook.com": {
-        "after": 18985409822,
+        "after": 19006139346,
         "caught_up": false,
-        "last_poll": "2026-12-13T18:19:03Z"
+        "last_poll": "2026-12-14T09:39:08Z"
       },
       "facebook.net": {
-        "after": 18984115097,
-        "caught_up": true,
-        "last_poll": "2026-12-13T18:19:03Z"
+        "after": 19002875471,
+        "caught_up": false,
+        "last_poll": "2026-12-14T09:39:08Z"
       },
       "fbcdn.com": {
         "after": null,
         "caught_up": true,
-        "last_poll": "2026-12-13T18:19:03Z"
+        "last_poll": "2026-12-14T09:39:08Z"
       },
       "fbcdn.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-13T18:19:03Z"
+        "last_poll": "2026-12-14T09:39:08Z"
       },
       "fbsbx.com": {
         "after": 18976428996,
         "caught_up": true,
-        "last_poll": "2026-12-13T18:19:03Z"
+        "last_poll": "2026-12-14T09:39:08Z"
       },
       "instagram.com": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-13T18:19:03Z"
+        "last_poll": "2026-12-14T09:39:08Z"
       },
       "wa.me": {
         "after": 18924546020,
         "caught_up": true,
-        "last_poll": "2026-12-13T18:19:03Z"
+        "last_poll": "2026-12-14T09:39:08Z"
       },
       "whatsapp.com": {
-        "after": 18984108365,
-        "caught_up": true,
-        "last_poll": "2026-12-13T18:19:03Z"
+        "after": 19002825410,
+        "caught_up": false,
+        "last_poll": "2026-12-14T09:39:08Z"
       },
       "whatsapp.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-13T18:19:03Z"
+        "last_poll": "2026-12-14T09:39:08Z"
       }
     }
   },
-  "updated_at": "2026-12-13T18:19:03Z",
+  "updated_at": "2026-12-14T09:39:08Z",
   "version": 2
 }

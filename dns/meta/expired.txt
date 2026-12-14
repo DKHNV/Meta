@@ -25,7 +25,6 @@ staging.scgraph.facebook.com
 symsrv.vip.facebook.com
 up.facebook.com
 v6.facebook.com
-wt.whatsapp.com
 www.dewey-lfs.vip.facebook.com
 www.dewey.vip.facebook.com
 www.symsrv.vip.facebook.com
