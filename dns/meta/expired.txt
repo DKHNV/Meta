@@ -1,7 +1,6 @@
 autodiscover.whatsapp.com
 c2p.facebook.net
 callagen.lab.x2p.facebook.net
-cdninstagram.com
 dev.facebook.com
 dewey-lfs.vip.facebook.com
 dewey.vip.facebook.com
@@ -12,7 +11,6 @@ interngraph.scgraph.facebook.com
 interngraph.staging.scgraph.facebook.com
 internmcr.facebook.com
 llama-ztp.corp.facebook.com
-manifold.facebook.net
 msgin.vvv.facebook.com
 newdev.facebook.com
 prod.scgraph.facebook.com

@@ -2,57 +2,57 @@
   "sources": {
     "certspotter": {
       "cdninstagram.com": {
-        "after": 18690253320,
-        "caught_up": true,
-        "last_poll": "2026-12-14T09:39:08Z"
+        "after": 19019926281,
+        "caught_up": false,
+        "last_poll": "2026-12-15T12:09:56Z"
       },
       "facebook.com": {
         "after": 19006139346,
-        "caught_up": false,
-        "last_poll": "2026-12-14T09:39:08Z"
+        "caught_up": true,
+        "last_poll": "2026-12-15T12:09:56Z"
       },
       "facebook.net": {
-        "after": 19002875471,
+        "after": 19030418563,
         "caught_up": false,
-        "last_poll": "2026-12-14T09:39:08Z"
+        "last_poll": "2026-12-15T12:09:56Z"
       },
       "fbcdn.com": {
         "after": null,
         "caught_up": true,
-        "last_poll": "2026-12-14T09:39:08Z"
+        "last_poll": "2026-12-15T12:09:56Z"
       },
       "fbcdn.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-14T09:39:08Z"
+        "last_poll": "2026-12-15T12:09:56Z"
       },
       "fbsbx.com": {
         "after": 18976428996,
         "caught_up": true,
-        "last_poll": "2026-12-14T09:39:08Z"
+        "last_poll": "2026-12-15T12:09:56Z"
       },
       "instagram.com": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-14T09:39:08Z"
+        "last_poll": "2026-12-15T12:09:56Z"
       },
       "wa.me": {
         "after": 18924546020,
         "caught_up": true,
-        "last_poll": "2026-12-14T09:39:08Z"
+        "last_poll": "2026-12-15T12:09:56Z"
       },
       "whatsapp.com": {
-        "after": 19002825410,
+        "after": 19023601125,
         "caught_up": false,
-        "last_poll": "2026-12-14T09:39:08Z"
+        "last_poll": "2026-12-15T12:09:56Z"
       },
       "whatsapp.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-14T09:39:08Z"
+        "last_poll": "2026-12-15T12:09:56Z"
       }
     }
   },
-  "updated_at": "2026-12-14T09:39:08Z",
+  "updated_at": "2026-12-15T12:09:56Z",
   "version": 2
 }
