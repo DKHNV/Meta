@@ -17,7 +17,6 @@ prod.scgraph.facebook.com
 rampart.facebook.com
 scgraph.facebook.com
 secure.internmcr.facebook.com
-silfra.facebook.net
 smtpin.mx.facebook.com
 staging.scgraph.facebook.com
 symsrv.vip.facebook.com
