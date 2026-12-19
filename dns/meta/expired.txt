@@ -4,7 +4,6 @@ callagen.lab.x2p.facebook.net
 dev.facebook.com
 dewey-lfs.vip.facebook.com
 dewey.vip.facebook.com
-extern-silfra.facebook.net
 hr.facebook.com
 interngraph.scgraph.facebook.com
 internmcr.facebook.com
