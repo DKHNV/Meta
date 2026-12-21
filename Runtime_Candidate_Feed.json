@@ -175,7 +175,7 @@
       "last_external_at": "2026-12-20T16:56:52Z",
       "last_observed": "2026-12-20T16:57:42Z",
       "observation_count": 75,
-      "presence_cycles": 18697,
+      "presence_cycles": 18768,
       "reactivation_count": 22,
       "seen_dates": [
         "2026-08-29",
@@ -339,7 +339,7 @@
       "suffix": "instagram.com"
     },
     {
-      "active_cycles": 158,
+      "active_cycles": 159,
       "candidate_id": "4c687cb9a6f1471ae5dadcc1bcb79580d0c10e1b9ce3a710ddcbe83ebece7d65",
       "current_presence": true,
       "current_routing_status": "expired",
@@ -349,7 +349,7 @@
       "last_external_at": "2026-12-20T13:54:52Z",
       "last_observed": "2026-12-20T13:59:52Z",
       "observation_count": 135,
-      "presence_cycles": 31405,
+      "presence_cycles": 31476,
       "reactivation_count": 29,
       "seen_dates": [
         "2026-08-29",
@@ -759,8 +759,8 @@
       "suffix": "facebook.com"
     }
   ],
-  "content_hash": "e4e0a7d21594d3f0af3b4870e1680dc81dfc2445149552d9d117b5e89c4b48c3",
-  "generated_at": "2026-12-21T03:56:42Z",
+  "content_hash": "09969c43e53fdaf636838b91dcb01470ecf489c5ea29df8b8da9a28067b26514",
+  "generated_at": "2026-12-21T09:57:27Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
