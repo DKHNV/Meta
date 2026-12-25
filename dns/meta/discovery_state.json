@@ -4,55 +4,55 @@
       "cdninstagram.com": {
         "after": 19019926281,
         "caught_up": true,
-        "last_poll": "2026-12-24T20:48:35Z"
+        "last_poll": "2026-12-25T01:40:53Z"
       },
       "facebook.com": {
         "after": 19109136335,
         "caught_up": true,
-        "last_poll": "2026-12-24T20:48:35Z"
+        "last_poll": "2026-12-25T01:40:53Z"
       },
       "facebook.net": {
-        "after": 19206369861,
-        "caught_up": true,
-        "last_poll": "2026-12-24T20:48:35Z"
+        "after": 19226105066,
+        "caught_up": false,
+        "last_poll": "2026-12-25T01:40:53Z"
       },
       "fbcdn.com": {
         "after": null,
         "caught_up": true,
-        "last_poll": "2026-12-24T20:48:35Z"
+        "last_poll": "2026-12-25T01:40:53Z"
       },
       "fbcdn.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-24T20:48:35Z"
+        "last_poll": "2026-12-25T01:40:53Z"
       },
       "fbsbx.com": {
         "after": 19172273259,
         "caught_up": true,
-        "last_poll": "2026-12-24T20:48:35Z"
+        "last_poll": "2026-12-25T01:40:53Z"
       },
       "instagram.com": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-24T20:48:35Z"
+        "last_poll": "2026-12-25T01:40:53Z"
       },
       "wa.me": {
         "after": 19090096823,
         "caught_up": true,
-        "last_poll": "2026-12-24T20:48:35Z"
+        "last_poll": "2026-12-25T01:40:53Z"
       },
       "whatsapp.com": {
-        "after": 19206366732,
-        "caught_up": true,
-        "last_poll": "2026-12-24T20:48:35Z"
+        "after": 19226101485,
+        "caught_up": false,
+        "last_poll": "2026-12-25T01:40:53Z"
       },
       "whatsapp.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-24T20:48:35Z"
+        "last_poll": "2026-12-25T01:40:53Z"
       }
     }
   },
-  "updated_at": "2026-12-24T20:48:35Z",
+  "updated_at": "2026-12-25T01:40:53Z",
   "version": 2
 }
