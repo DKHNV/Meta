@@ -8,14 +8,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "alpha.facebook.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.202.141",
-        "57.144.220.141"
+        "57.144.194.141",
+        "57.144.200.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -23,21 +23,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.202.141"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "57.144.200.141"
           ],
           "status": "OK"
         }
@@ -56,13 +56,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "alpha.intern.facebook.com",
       "ipv4": [
-        "57.144.220.146",
-        "157.240.11.6"
+        "57.144.194.146",
+        "57.144.204.146",
+        "157.240.254.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -70,21 +71,21 @@
         "1.1.1.1": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.6"
+            "157.240.254.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.146"
+            "57.144.194.146"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.6"
+            "57.144.204.146"
           ],
           "status": "OK"
         }
@@ -103,14 +104,13 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "api.instagram.com",
       "ipv4": [
-        "57.144.4.192",
-        "57.144.220.192",
-        "157.240.11.52"
+        "57.144.194.192",
+        "157.240.26.63"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -118,21 +118,21 @@
         "1.1.1.1": {
           "canonical_name": "instagram.c10r.instagram.com",
           "ipv4": [
-            "57.144.4.192"
+            "157.240.26.63"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "instagram.c10r.instagram.com",
           "ipv4": [
-            "57.144.220.192"
+            "57.144.194.192"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "instagram.c10r.instagram.com",
           "ipv4": [
-            "157.240.11.52"
+            "57.144.194.192"
           ],
           "status": "OK"
         }
@@ -151,14 +151,14 @@
       "first_seen": "2026-09-14T15:12:27Z",
       "hostname": "apps.fbsbx.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.220.141",
-        "157.240.11.17"
+        "57.144.194.141",
+        "57.144.200.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -166,21 +166,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.17"
+            "57.144.200.141"
           ],
           "status": "OK"
         }
@@ -235,13 +235,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "beta.facebook.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.220.141"
+        "57.144.194.141",
+        "57.144.204.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -249,21 +250,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -282,14 +283,14 @@
       "first_seen": "2026-08-21T09:10:25Z",
       "hostname": "beta.facebook.net",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.202.141",
-        "57.144.220.141"
+        "57.144.194.141",
+        "57.144.204.141",
+        "157.240.254.12"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -297,21 +298,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.202.141"
+            "157.240.254.12"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -402,14 +403,13 @@
       "first_seen": "2026-09-14T15:12:27Z",
       "hostname": "cdn.fbsbx.com",
       "ipv4": [
-        "57.144.202.128",
-        "57.144.220.128",
-        "157.240.11.22"
+        "57.144.194.128",
+        "157.240.254.7"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -417,21 +417,21 @@
         "1.1.1.1": {
           "canonical_name": "scontent.xx.fbcdn.net",
           "ipv4": [
-            "57.144.202.128"
+            "157.240.254.7"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "scontent.xx.fbcdn.net",
           "ipv4": [
-            "57.144.220.128"
+            "57.144.194.128"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "scontent.xx.fbcdn.net",
           "ipv4": [
-            "157.240.11.22"
+            "57.144.194.128"
           ],
           "status": "OK"
         }
@@ -444,18 +444,18 @@
     },
     "cdninstagram.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 27,
+      "consecutive_negative_checks": 28,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "cdninstagram.com",
       "ipv4": [],
-      "last_check": "2026-12-25T01:40:53Z",
-      "last_failure": "2026-12-25T01:40:53Z",
-      "last_negative": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
+      "last_failure": "2026-12-25T10:59:33Z",
+      "last_negative": "2026-12-25T10:59:33Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 27,
+      "negative_observations": 28,
       "negative_since": "2026-12-15T12:09:56Z",
       "quarantined_at": "2026-12-22T20:59:30Z",
       "resolver_results": {
@@ -486,13 +486,14 @@
       "first_seen": "2026-08-21T09:10:25Z",
       "hostname": "cloud.x2p.facebook.net",
       "ipv4": [
-        "57.144.5.161",
-        "57.144.221.161"
+        "57.144.195.161",
+        "57.144.205.161",
+        "157.240.26.219"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -500,21 +501,21 @@
         "1.1.1.1": {
           "canonical_name": "cloud-x2p.c10r.facebook.com",
           "ipv4": [
-            "57.144.5.161"
+            "157.240.26.219"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "cloud-x2p.c10r.facebook.com",
           "ipv4": [
-            "57.144.221.161"
+            "57.144.195.161"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "cloud-x2p.c10r.facebook.com",
           "ipv4": [
-            "57.144.5.161"
+            "57.144.205.161"
           ],
           "status": "OK"
         }
@@ -533,13 +534,14 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "connect.facebook.net",
       "ipv4": [
-        "57.144.4.128",
-        "57.144.220.128"
+        "57.144.194.128",
+        "57.144.200.128",
+        "157.240.26.27"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -547,21 +549,21 @@
         "1.1.1.1": {
           "canonical_name": "scontent.xx.fbcdn.net",
           "ipv4": [
-            "57.144.4.128"
+            "157.240.26.27"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "scontent.xx.fbcdn.net",
           "ipv4": [
-            "57.144.220.128"
+            "57.144.194.128"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "scontent.xx.fbcdn.net",
           "ipv4": [
-            "57.144.4.128"
+            "57.144.200.128"
           ],
           "status": "OK"
         }
@@ -580,14 +582,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "cstools.facebook.com",
       "ipv4": [
-        "57.144.4.146",
-        "57.144.220.146",
-        "157.240.11.6"
+        "57.144.194.146",
+        "57.144.204.146",
+        "157.240.26.9"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -595,21 +597,21 @@
         "1.1.1.1": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.146"
+            "157.240.26.9"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.146"
+            "57.144.194.146"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.6"
+            "57.144.204.146"
           ],
           "status": "OK"
         }
@@ -754,10 +756,10 @@
         "34.102.239.211",
         "34.110.180.34"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -779,7 +781,7 @@
         "9.9.9.9": {
           "canonical_name": "mailgun.org",
           "ipv4": [
-            "34.102.239.211"
+            "34.110.180.34"
           ],
           "status": "OK"
         }
@@ -798,14 +800,14 @@
       "first_seen": "2026-09-14T15:12:27Z",
       "hostname": "embed.fbsbx.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.202.141",
-        "57.144.220.141"
+        "57.144.194.141",
+        "57.144.204.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -813,21 +815,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.202.141"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -840,18 +842,18 @@
     },
     "extern-silfra.facebook.net": {
       "canonical_name": null,
-      "consecutive_negative_checks": 17,
+      "consecutive_negative_checks": 18,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T09:10:25Z",
       "hostname": "extern-silfra.facebook.net",
       "ipv4": [],
-      "last_check": "2026-12-25T01:40:53Z",
-      "last_failure": "2026-12-25T01:40:53Z",
-      "last_negative": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
+      "last_failure": "2026-12-25T10:59:33Z",
+      "last_negative": "2026-12-25T10:59:33Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 17,
+      "negative_observations": 18,
       "negative_since": "2026-12-19T15:08:46Z",
       "quarantined_at": null,
       "resolver_results": {
@@ -882,13 +884,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "extern.facebook.com",
       "ipv4": [
-        "57.144.4.146",
-        "57.144.220.146"
+        "57.144.194.146",
+        "57.144.204.146",
+        "157.240.26.9"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -896,21 +899,21 @@
         "1.1.1.1": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.146"
+            "157.240.26.9"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.146"
+            "57.144.194.146"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.146"
+            "57.144.204.146"
           ],
           "status": "OK"
         }
@@ -929,14 +932,14 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "facebook.com",
       "ipv4": [
-        "57.144.4.1",
-        "57.144.202.1",
-        "57.144.220.1"
+        "57.144.194.1",
+        "57.144.204.1",
+        "157.240.26.35"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -944,21 +947,21 @@
         "1.1.1.1": {
           "canonical_name": "facebook.com",
           "ipv4": [
-            "57.144.202.1"
+            "157.240.26.35"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "facebook.com",
           "ipv4": [
-            "57.144.220.1"
+            "57.144.194.1"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "facebook.com",
           "ipv4": [
-            "57.144.4.1"
+            "57.144.204.1"
           ],
           "status": "OK"
         }
@@ -978,14 +981,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "fb.alpha.facebook.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.202.141",
-        "57.144.220.141"
+        "57.144.194.141",
+        "57.144.204.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -993,21 +996,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.202.141"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -1026,14 +1029,13 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "fb.beta.facebook.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.220.141",
-        "157.240.11.17"
+        "57.144.194.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1041,21 +1043,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.17"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         }
@@ -1074,14 +1076,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "fb.m.alpha.facebook.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.220.141",
-        "157.240.11.17"
+        "57.144.194.141",
+        "57.144.204.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1089,21 +1091,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.17"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -1122,13 +1124,13 @@
       "first_seen": "2026-09-14T15:12:27Z",
       "hostname": "fbsbx.com",
       "ipv4": [
-        "57.144.4.1",
-        "57.144.220.1"
+        "57.144.194.1",
+        "57.144.204.1"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1136,21 +1138,21 @@
         "1.1.1.1": {
           "canonical_name": "fbsbx.com",
           "ipv4": [
-            "57.144.4.1"
+            "57.144.204.1"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "fbsbx.com",
           "ipv4": [
-            "57.144.220.1"
+            "57.144.194.1"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "fbsbx.com",
           "ipv4": [
-            "57.144.4.1"
+            "57.144.204.1"
           ],
           "status": "OK"
         }
@@ -1169,13 +1171,14 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "graph.facebook.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.220.141"
+        "57.144.20.141",
+        "57.144.194.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1183,21 +1186,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.20.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         }
@@ -1216,13 +1219,12 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "h.facebook.com",
       "ipv4": [
-        "66.220.149.254",
         "173.252.95.252"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1230,7 +1232,7 @@
         "1.1.1.1": {
           "canonical_name": "headers-regional.vvv.facebook.com",
           "ipv4": [
-            "66.220.149.254"
+            "173.252.95.252"
           ],
           "status": "OK"
         },
@@ -1314,13 +1316,13 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "instagram.com",
       "ipv4": [
-        "57.144.220.34",
-        "157.240.11.174"
+        "57.144.194.34",
+        "57.144.204.34"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1328,21 +1330,21 @@
         "1.1.1.1": {
           "canonical_name": "instagram.com",
           "ipv4": [
-            "157.240.11.174"
+            "57.144.204.34"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "instagram.com",
           "ipv4": [
-            "57.144.220.34"
+            "57.144.194.34"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "instagram.com",
           "ipv4": [
-            "157.240.11.174"
+            "57.144.194.34"
           ],
           "status": "OK"
         }
@@ -1361,14 +1363,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "intern.facebook.com",
       "ipv4": [
-        "57.144.4.146",
-        "57.144.220.146",
-        "157.240.11.6"
+        "57.144.194.146",
+        "57.144.204.146",
+        "157.240.26.9"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1376,21 +1378,21 @@
         "1.1.1.1": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.6"
+            "157.240.26.9"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.146"
+            "57.144.194.146"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.146"
+            "57.144.204.146"
           ],
           "status": "OK"
         }
@@ -1403,18 +1405,18 @@
     },
     "interngraph.prod.scgraph.facebook.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 18,
+      "consecutive_negative_checks": 19,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "interngraph.prod.scgraph.facebook.com",
       "ipv4": [],
-      "last_check": "2026-12-25T01:40:53Z",
-      "last_failure": "2026-12-25T01:40:53Z",
-      "last_negative": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
+      "last_failure": "2026-12-25T10:59:33Z",
+      "last_negative": "2026-12-25T10:59:33Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 18,
+      "negative_observations": 19,
       "negative_since": "2026-12-19T09:35:20Z",
       "quarantined_at": null,
       "resolver_results": {
@@ -1423,7 +1425,7 @@
           "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
           "non_global_ipv4": [
-            "10.110.151.15"
+            "10.110.199.18"
           ],
           "status": "NON_GLOBAL_A"
         },
@@ -1432,7 +1434,7 @@
           "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
           "non_global_ipv4": [
-            "10.110.151.15"
+            "10.110.143.20"
           ],
           "status": "NON_GLOBAL_A"
         },
@@ -1505,18 +1507,18 @@
     },
     "interngraph.staging.scgraph.facebook.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 18,
+      "consecutive_negative_checks": 19,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "interngraph.staging.scgraph.facebook.com",
       "ipv4": [],
-      "last_check": "2026-12-25T01:40:53Z",
-      "last_failure": "2026-12-25T01:40:53Z",
-      "last_negative": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
+      "last_failure": "2026-12-25T10:59:33Z",
+      "last_negative": "2026-12-25T10:59:33Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 18,
+      "negative_observations": 19,
       "negative_since": "2026-12-19T09:35:20Z",
       "quarantined_at": null,
       "resolver_results": {
@@ -1525,7 +1527,7 @@
           "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
           "non_global_ipv4": [
-            "10.110.151.15"
+            "10.110.159.14"
           ],
           "status": "NON_GLOBAL_A"
         },
@@ -1534,7 +1536,7 @@
           "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
           "non_global_ipv4": [
-            "10.110.199.18"
+            "10.110.143.20"
           ],
           "status": "NON_GLOBAL_A"
         },
@@ -1543,7 +1545,7 @@
           "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
           "non_global_ipv4": [
-            "10.110.159.14"
+            "10.110.199.18"
           ],
           "status": "NON_GLOBAL_A"
         }
@@ -1562,13 +1564,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "internmc.facebook.com",
       "ipv4": [
-        "57.144.220.134",
-        "157.240.11.26"
+        "57.144.194.134",
+        "57.144.200.134",
+        "157.240.26.23"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1576,21 +1579,21 @@
         "1.1.1.1": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.26"
+            "157.240.26.23"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.134"
+            "57.144.194.134"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.26"
+            "57.144.200.134"
           ],
           "status": "OK"
         }
@@ -1645,14 +1648,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "latest.facebook.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.202.141",
-        "57.144.220.141"
+        "57.144.194.141",
+        "57.144.204.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1660,21 +1663,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.202.141"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -1729,14 +1732,13 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "m.alpha.facebook.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.220.141",
-        "157.240.11.17"
+        "57.144.194.141",
+        "157.240.254.12"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1744,21 +1746,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "157.240.254.12"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.17"
+            "57.144.194.141"
           ],
           "status": "OK"
         }
@@ -1777,13 +1779,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "m.beta.facebook.com",
       "ipv4": [
-        "57.144.220.141",
-        "157.240.11.17"
+        "57.144.194.141",
+        "57.144.204.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1791,21 +1794,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.17"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.17"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -1824,14 +1827,14 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "m.facebook.com",
       "ipv4": [
-        "57.144.4.1",
-        "57.144.220.1",
-        "157.240.11.35"
+        "57.144.194.1",
+        "57.144.204.1",
+        "157.240.26.35"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1839,21 +1842,21 @@
         "1.1.1.1": {
           "canonical_name": "star-mini.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.35"
+            "157.240.26.35"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star-mini.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.1"
+            "57.144.194.1"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star-mini.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.1"
+            "57.144.204.1"
           ],
           "status": "OK"
         }
@@ -1872,13 +1875,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "m.intern.facebook.com",
       "ipv4": [
-        "57.144.4.146",
-        "57.144.220.146"
+        "57.144.194.146",
+        "57.144.204.146",
+        "157.240.26.9"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1886,21 +1890,21 @@
         "1.1.1.1": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.146"
+            "157.240.26.9"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.146"
+            "57.144.194.146"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "extern.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.146"
+            "57.144.204.146"
           ],
           "status": "OK"
         }
@@ -1919,14 +1923,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "m.internmc.facebook.com",
       "ipv4": [
-        "57.144.202.134",
-        "57.144.220.134",
-        "157.240.11.26"
+        "57.144.194.134",
+        "57.144.204.134",
+        "157.240.26.23"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1934,21 +1938,21 @@
         "1.1.1.1": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "57.144.202.134"
+            "157.240.26.23"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.134"
+            "57.144.194.134"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.26"
+            "57.144.204.134"
           ],
           "status": "OK"
         }
@@ -1961,18 +1965,18 @@
     },
     "manifold.facebook.net": {
       "canonical_name": null,
-      "consecutive_negative_checks": 27,
+      "consecutive_negative_checks": 28,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T09:10:25Z",
       "hostname": "manifold.facebook.net",
       "ipv4": [],
-      "last_check": "2026-12-25T01:40:53Z",
-      "last_failure": "2026-12-25T01:40:53Z",
-      "last_negative": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
+      "last_failure": "2026-12-25T10:59:33Z",
+      "last_negative": "2026-12-25T10:59:33Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 27,
+      "negative_observations": 28,
       "negative_since": "2026-12-15T12:09:56Z",
       "quarantined_at": "2026-12-22T20:59:30Z",
       "resolver_results": {
@@ -2006,10 +2010,10 @@
         "163.114.130.19",
         "163.114.132.19"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2051,12 +2055,13 @@
       "hostname": "msgin-regional.vvv.facebook.com",
       "ipv4": [
         "66.220.149.251",
+        "173.252.82.250",
         "173.252.87.251"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2071,7 +2076,7 @@
         "8.8.8.8": {
           "canonical_name": "msgin-regional.vvv.facebook.com",
           "ipv4": [
-            "173.252.87.251"
+            "173.252.82.250"
           ],
           "status": "OK"
         },
@@ -2169,14 +2174,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "p.facebook.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.220.141",
-        "157.240.11.17"
+        "57.144.194.141",
+        "57.144.204.141",
+        "157.240.254.12"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2184,21 +2189,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "157.240.254.12"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.17"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -2217,13 +2222,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "payments.facebook.com",
       "ipv4": [
-        "57.144.4.141",
-        "57.144.220.141"
+        "57.144.194.141",
+        "57.144.204.141",
+        "157.240.254.12"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2231,21 +2237,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "157.240.254.12"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.141"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -2264,13 +2270,13 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "prod.facebook.com",
       "ipv4": [
-        "57.144.220.141",
-        "157.240.11.17"
+        "57.144.194.141",
+        "57.144.204.141"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2278,21 +2284,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.17"
+            "57.144.204.141"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.17"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -2305,18 +2311,18 @@
     },
     "prod.scgraph.facebook.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 18,
+      "consecutive_negative_checks": 19,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "prod.scgraph.facebook.com",
       "ipv4": [],
-      "last_check": "2026-12-25T01:40:53Z",
-      "last_failure": "2026-12-25T01:40:53Z",
-      "last_negative": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
+      "last_failure": "2026-12-25T10:59:33Z",
+      "last_negative": "2026-12-25T10:59:33Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 18,
+      "negative_observations": 19,
       "negative_since": "2026-12-19T09:35:20Z",
       "quarantined_at": null,
       "resolver_results": {
@@ -2325,7 +2331,7 @@
           "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
           "non_global_ipv4": [
-            "10.110.159.14"
+            "10.110.151.15"
           ],
           "status": "NON_GLOBAL_A"
         },
@@ -2334,7 +2340,7 @@
           "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
           "non_global_ipv4": [
-            "10.110.135.19"
+            "10.110.143.20"
           ],
           "status": "NON_GLOBAL_A"
         },
@@ -2398,14 +2404,14 @@
       "first_seen": "2026-08-22T14:51:26Z",
       "hostname": "registry.x2p.facebook.net",
       "ipv4": [
-        "57.144.5.129",
-        "57.144.221.129",
-        "157.240.11.220"
+        "57.144.195.129",
+        "57.144.205.129",
+        "157.240.254.222"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2413,21 +2419,21 @@
         "1.1.1.1": {
           "canonical_name": "edge-x2p.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.220"
+            "157.240.254.222"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "edge-x2p.c10r.facebook.com",
           "ipv4": [
-            "57.144.221.129"
+            "57.144.195.129"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "edge-x2p.c10r.facebook.com",
           "ipv4": [
-            "57.144.5.129"
+            "57.144.205.129"
           ],
           "status": "OK"
         }
@@ -2497,13 +2503,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "secure.alpha.facebook.com",
       "ipv4": [
-        "57.144.220.139",
-        "157.240.11.13"
+        "57.144.194.139",
+        "57.144.204.139",
+        "157.240.26.14"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2511,21 +2518,21 @@
         "1.1.1.1": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.13"
+            "157.240.26.14"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.139"
+            "57.144.194.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.13"
+            "57.144.204.139"
           ],
           "status": "OK"
         }
@@ -2544,14 +2551,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "secure.beta.facebook.com",
       "ipv4": [
-        "57.144.4.139",
-        "57.144.220.139",
-        "157.240.11.13"
+        "57.144.194.139",
+        "57.144.200.139",
+        "157.240.26.14"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2559,21 +2566,21 @@
         "1.1.1.1": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.13"
+            "157.240.26.14"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.139"
+            "57.144.194.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.139"
+            "57.144.200.139"
           ],
           "status": "OK"
         }
@@ -2592,14 +2599,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "secure.facebook.com",
       "ipv4": [
-        "57.144.4.139",
-        "57.144.220.139",
-        "157.240.11.13"
+        "57.144.194.139",
+        "57.144.204.139",
+        "157.240.254.9"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2607,21 +2614,21 @@
         "1.1.1.1": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.13"
+            "157.240.254.9"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.139"
+            "57.144.194.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.139"
+            "57.144.204.139"
           ],
           "status": "OK"
         }
@@ -2640,14 +2647,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "secure.intern.facebook.com",
       "ipv4": [
-        "57.144.4.134",
-        "57.144.220.134",
-        "157.240.11.26"
+        "57.144.194.134",
+        "57.144.204.134",
+        "157.240.26.23"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2655,21 +2662,21 @@
         "1.1.1.1": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.134"
+            "157.240.26.23"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.134"
+            "57.144.194.134"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.26"
+            "57.144.204.134"
           ],
           "status": "OK"
         }
@@ -2688,14 +2695,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "secure.internmc.facebook.com",
       "ipv4": [
-        "57.144.4.134",
-        "57.144.220.134",
-        "157.240.11.26"
+        "57.144.194.134",
+        "57.144.204.134",
+        "157.240.254.1"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2703,21 +2710,21 @@
         "1.1.1.1": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.134"
+            "157.240.254.1"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.134"
+            "57.144.194.134"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "intern-managed-client.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.26"
+            "57.144.204.134"
           ],
           "status": "OK"
         }
@@ -2772,13 +2779,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "secure.latest.facebook.com",
       "ipv4": [
-        "57.144.220.139",
-        "157.240.11.13"
+        "57.144.194.139",
+        "57.144.204.139",
+        "157.240.26.14"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2786,21 +2794,21 @@
         "1.1.1.1": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.13"
+            "157.240.26.14"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.139"
+            "57.144.194.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.13"
+            "57.144.204.139"
           ],
           "status": "OK"
         }
@@ -2819,14 +2827,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "secure.prod.facebook.com",
       "ipv4": [
-        "57.144.4.139",
-        "57.144.220.139",
-        "157.240.11.13"
+        "57.144.194.139",
+        "57.144.200.139",
+        "157.240.254.9"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2834,21 +2842,21 @@
         "1.1.1.1": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.13"
+            "157.240.254.9"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.139"
+            "57.144.194.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.139"
+            "57.144.200.139"
           ],
           "status": "OK"
         }
@@ -2867,13 +2875,13 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "secure.trunkstable.facebook.com",
       "ipv4": [
-        "57.144.220.139",
-        "157.240.11.13"
+        "57.144.194.139",
+        "157.240.254.9"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2881,21 +2889,21 @@
         "1.1.1.1": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.13"
+            "157.240.254.9"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.139"
+            "57.144.194.139"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "secure.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.13"
+            "57.144.194.139"
           ],
           "status": "OK"
         }
@@ -2914,14 +2922,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "shortwave.facebook.com",
       "ipv4": [
-        "57.144.4.131",
-        "57.144.202.131",
-        "57.144.220.131"
+        "57.144.194.131",
+        "57.144.204.131",
+        "157.240.254.4"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2929,21 +2937,21 @@
         "1.1.1.1": {
           "canonical_name": "shortwave.c10r.facebook.com",
           "ipv4": [
-            "57.144.202.131"
+            "157.240.254.4"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "shortwave.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.131"
+            "57.144.194.131"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "shortwave.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.131"
+            "57.144.204.131"
           ],
           "status": "OK"
         }
@@ -2956,27 +2964,27 @@
     },
     "silfra.facebook.net": {
       "canonical_name": null,
-      "consecutive_negative_checks": 20,
+      "consecutive_negative_checks": 21,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T09:10:25Z",
       "hostname": "silfra.facebook.net",
       "ipv4": [],
-      "last_check": "2026-12-25T01:40:53Z",
-      "last_failure": "2026-12-25T01:40:53Z",
-      "last_negative": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
+      "last_failure": "2026-12-25T10:59:33Z",
+      "last_negative": "2026-12-25T10:59:33Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 20,
+      "negative_observations": 21,
       "negative_since": "2026-12-18T09:59:17Z",
-      "quarantined_at": null,
+      "quarantined_at": "2026-12-25T10:59:33Z",
       "resolver_results": {
         "1.1.1.1": {
           "canonical_name": "intern-regional.vvv.facebook.com",
           "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
           "non_global_ipv4": [
-            "10.110.143.17"
+            "10.110.159.20"
           ],
           "status": "NON_GLOBAL_A"
         },
@@ -2994,7 +3002,7 @@
           "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
           "non_global_ipv4": [
-            "10.110.159.20"
+            "10.110.143.17"
           ],
           "status": "NON_GLOBAL_A"
         }
@@ -3003,7 +3011,7 @@
       "sources": [
         "facebook-infra:facebook.net"
       ],
-      "status": "suspect"
+      "status": "quarantine"
     },
     "smtpin.mx.facebook.com": {
       "canonical_name": null,
@@ -3049,14 +3057,12 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "smtpin.vvv.facebook.com",
       "ipv4": [
-        "66.220.149.251",
-        "173.252.82.250",
-        "173.252.87.251"
+        "66.220.149.251"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3064,14 +3070,14 @@
         "1.1.1.1": {
           "canonical_name": "smtpin.vvv.facebook.com",
           "ipv4": [
-            "173.252.87.251"
+            "66.220.149.251"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "smtpin.vvv.facebook.com",
           "ipv4": [
-            "173.252.82.250"
+            "66.220.149.251"
           ],
           "status": "OK"
         },
@@ -3097,14 +3103,14 @@
       "first_seen": "2026-08-21T09:10:25Z",
       "hostname": "socialplugin.facebook.net",
       "ipv4": [
-        "57.144.202.141",
-        "57.144.220.141",
-        "157.240.11.17"
+        "57.144.194.141",
+        "57.144.204.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3112,21 +3118,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.202.141"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.17"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -3139,18 +3145,18 @@
     },
     "staging.scgraph.facebook.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 18,
+      "consecutive_negative_checks": 19,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "staging.scgraph.facebook.com",
       "ipv4": [],
-      "last_check": "2026-12-25T01:40:53Z",
-      "last_failure": "2026-12-25T01:40:53Z",
-      "last_negative": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
+      "last_failure": "2026-12-25T10:59:33Z",
+      "last_negative": "2026-12-25T10:59:33Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 18,
+      "negative_observations": 19,
       "negative_since": "2026-12-19T09:35:20Z",
       "quarantined_at": null,
       "resolver_results": {
@@ -3168,7 +3174,7 @@
           "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
           "non_global_ipv4": [
-            "10.110.151.15"
+            "10.110.143.20"
           ],
           "status": "NON_GLOBAL_A"
         },
@@ -3177,7 +3183,7 @@
           "detail": "A records exist, but none are public unicast IPv4 addresses",
           "ipv4": [],
           "non_global_ipv4": [
-            "10.110.159.14"
+            "10.110.135.19"
           ],
           "status": "NON_GLOBAL_A"
         }
@@ -3232,14 +3238,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "trunkstable.facebook.com",
       "ipv4": [
-        "57.144.202.141",
-        "57.144.220.141",
-        "157.240.11.17"
+        "57.144.194.141",
+        "57.144.204.141",
+        "157.240.26.18"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3247,21 +3253,21 @@
         "1.1.1.1": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.202.141"
+            "157.240.26.18"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.141"
+            "57.144.194.141"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.17"
+            "57.144.204.141"
           ],
           "status": "OK"
         }
@@ -3352,14 +3358,14 @@
       "first_seen": "2026-10-15T07:41:37Z",
       "hostname": "vault.x2p.facebook.net",
       "ipv4": [
-        "57.144.5.129",
-        "57.144.221.129",
-        "157.240.11.220"
+        "57.144.195.129",
+        "57.144.205.129",
+        "157.240.26.222"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3367,21 +3373,21 @@
         "1.1.1.1": {
           "canonical_name": "edge-x2p.c10r.facebook.com",
           "ipv4": [
-            "57.144.5.129"
+            "157.240.26.222"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "edge-x2p.c10r.facebook.com",
           "ipv4": [
-            "57.144.221.129"
+            "57.144.195.129"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "edge-x2p.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.220"
+            "57.144.205.129"
           ],
           "status": "OK"
         }
@@ -3400,13 +3406,14 @@
       "first_seen": "2026-10-15T07:41:37Z",
       "hostname": "vaulthosted.x2p.facebook.net",
       "ipv4": [
-        "57.144.5.129",
-        "57.144.221.129"
+        "57.144.195.129",
+        "57.144.205.129",
+        "157.240.254.222"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3414,21 +3421,21 @@
         "1.1.1.1": {
           "canonical_name": "edge-x2p.c10r.facebook.com",
           "ipv4": [
-            "57.144.5.129"
+            "157.240.254.222"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "edge-x2p.c10r.facebook.com",
           "ipv4": [
-            "57.144.221.129"
+            "57.144.195.129"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "edge-x2p.c10r.facebook.com",
           "ipv4": [
-            "57.144.5.129"
+            "57.144.205.129"
           ],
           "status": "OK"
         }
@@ -3447,14 +3454,14 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "wa.me",
       "ipv4": [
-        "57.144.5.32",
-        "57.144.203.32",
-        "57.144.221.32"
+        "57.144.195.32",
+        "57.144.201.32",
+        "57.144.205.32"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3462,21 +3469,21 @@
         "1.1.1.1": {
           "canonical_name": "wa.me",
           "ipv4": [
-            "57.144.203.32"
+            "57.144.205.32"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "wa.me",
           "ipv4": [
-            "57.144.221.32"
+            "57.144.195.32"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "wa.me",
           "ipv4": [
-            "57.144.5.32"
+            "57.144.201.32"
           ],
           "status": "OK"
         }
@@ -3496,14 +3503,14 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "web.whatsapp.com",
       "ipv4": [
-        "57.144.5.32",
-        "57.144.221.32",
-        "157.240.11.53"
+        "57.144.195.32",
+        "57.144.201.32",
+        "157.240.254.60"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3511,21 +3518,21 @@
         "1.1.1.1": {
           "canonical_name": "mmx-ds.cdn.whatsapp.net",
           "ipv4": [
-            "57.144.5.32"
+            "157.240.254.60"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "mmx-ds.cdn.whatsapp.net",
           "ipv4": [
-            "57.144.221.32"
+            "57.144.195.32"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "mmx-ds.cdn.whatsapp.net",
           "ipv4": [
-            "157.240.11.53"
+            "57.144.201.32"
           ],
           "status": "OK"
         }
@@ -3544,13 +3551,14 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "whatsapp.com",
       "ipv4": [
-        "57.144.221.32",
-        "157.240.11.53"
+        "57.144.195.32",
+        "57.144.205.32",
+        "157.240.26.54"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3558,21 +3566,21 @@
         "1.1.1.1": {
           "canonical_name": "whatsapp.com",
           "ipv4": [
-            "157.240.11.53"
+            "157.240.26.54"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "whatsapp.com",
           "ipv4": [
-            "57.144.221.32"
+            "57.144.195.32"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "whatsapp.com",
           "ipv4": [
-            "157.240.11.53"
+            "57.144.205.32"
           ],
           "status": "OK"
         }
@@ -3586,18 +3594,18 @@
     },
     "wt.whatsapp.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 28,
+      "consecutive_negative_checks": 29,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "wt.whatsapp.com",
       "ipv4": [],
-      "last_check": "2026-12-25T01:40:53Z",
-      "last_failure": "2026-12-25T01:40:53Z",
-      "last_negative": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
+      "last_failure": "2026-12-25T10:59:33Z",
+      "last_negative": "2026-12-25T10:59:33Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 28,
+      "negative_observations": 29,
       "negative_since": "2026-12-14T09:39:08Z",
       "quarantined_at": "2026-12-21T11:05:45Z",
       "resolver_results": {
@@ -3700,13 +3708,14 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "www.facebook.com",
       "ipv4": [
-        "57.144.4.1",
-        "157.240.11.35"
+        "57.144.200.1",
+        "57.144.204.1",
+        "157.240.26.35"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3714,21 +3723,21 @@
         "1.1.1.1": {
           "canonical_name": "star-mini.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.1"
+            "157.240.26.35"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "star-mini.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.35"
+            "57.144.204.1"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "star-mini.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.1"
+            "57.144.200.1"
           ],
           "status": "OK"
         }
@@ -3747,14 +3756,14 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "www.instagram.com",
       "ipv4": [
-        "57.144.4.34",
-        "57.144.220.34",
-        "157.240.11.174"
+        "57.144.194.34",
+        "57.144.204.34",
+        "157.240.254.174"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3762,21 +3771,21 @@
         "1.1.1.1": {
           "canonical_name": "z-p42-instagram.c10r.instagram.com",
           "ipv4": [
-            "57.144.4.34"
+            "157.240.254.174"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "z-p42-instagram.c10r.instagram.com",
           "ipv4": [
-            "57.144.220.34"
+            "57.144.194.34"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "z-p42-instagram.c10r.instagram.com",
           "ipv4": [
-            "157.240.11.174"
+            "57.144.204.34"
           ],
           "status": "OK"
         }
@@ -3831,13 +3840,14 @@
       "first_seen": "2026-08-21T08:38:36Z",
       "hostname": "www.whatsapp.com",
       "ipv4": [
-        "57.144.221.32",
-        "157.240.11.53"
+        "57.144.195.32",
+        "57.144.205.32",
+        "157.240.26.54"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3845,21 +3855,21 @@
         "1.1.1.1": {
           "canonical_name": "mmx-ds.cdn.whatsapp.net",
           "ipv4": [
-            "157.240.11.53"
+            "157.240.26.54"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "mmx-ds.cdn.whatsapp.net",
           "ipv4": [
-            "57.144.221.32"
+            "57.144.195.32"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "mmx-ds.cdn.whatsapp.net",
           "ipv4": [
-            "157.240.11.53"
+            "57.144.205.32"
           ],
           "status": "OK"
         }
@@ -3878,14 +3888,14 @@
       "first_seen": "2026-08-21T08:46:23Z",
       "hostname": "z.facebook.com",
       "ipv4": [
-        "57.144.4.6",
-        "57.144.220.6",
-        "157.240.11.36"
+        "57.144.194.6",
+        "57.144.200.6",
+        "157.240.254.37"
       ],
-      "last_check": "2026-12-25T01:40:53Z",
+      "last_check": "2026-12-25T10:59:33Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-25T01:40:53Z",
+      "last_success": "2026-12-25T10:59:33Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3893,21 +3903,21 @@
         "1.1.1.1": {
           "canonical_name": "z-m.c10r.facebook.com",
           "ipv4": [
-            "57.144.4.6"
+            "157.240.254.37"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "z-m.c10r.facebook.com",
           "ipv4": [
-            "57.144.220.6"
+            "57.144.194.6"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "z-m.c10r.facebook.com",
           "ipv4": [
-            "157.240.11.36"
+            "57.144.200.6"
           ],
           "status": "OK"
         }
@@ -3919,6 +3929,6 @@
       "status": "active"
     }
   },
-  "updated_at": "2026-12-25T01:40:53Z",
+  "updated_at": "2026-12-25T10:59:33Z",
   "version": 2
 }
