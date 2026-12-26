@@ -175,7 +175,7 @@
       "last_external_at": "2026-12-25T19:34:26Z",
       "last_observed": "2026-12-25T19:35:02Z",
       "observation_count": 76,
-      "presence_cycles": 20106,
+      "presence_cycles": 20177,
       "reactivation_count": 23,
       "seen_dates": [
         "2026-08-29",
@@ -350,7 +350,7 @@
       "last_external_at": "2026-12-25T19:07:41Z",
       "last_observed": "2026-12-25T19:20:00Z",
       "observation_count": 137,
-      "presence_cycles": 32819,
+      "presence_cycles": 32890,
       "reactivation_count": 30,
       "seen_dates": [
         "2026-08-29",
@@ -762,8 +762,8 @@
       "suffix": "facebook.com"
     }
   ],
-  "content_hash": "6730779d969bcda136c48c3bb487a8e7a50cfd833a53ebc26fc83311d4c07b4f",
-  "generated_at": "2026-12-26T09:55:58Z",
+  "content_hash": "564d7897be0a3ff3aaf2019b3b7ce351880620141cf8c2fd1abbfc24d1f694c8",
+  "generated_at": "2026-12-26T15:55:48Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
