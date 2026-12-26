@@ -1,5 +1,1 @@
 extern-silfra.facebook.net
-interngraph.prod.scgraph.facebook.com
-interngraph.staging.scgraph.facebook.com
-prod.scgraph.facebook.com
-staging.scgraph.facebook.com

@@ -1,4 +1,8 @@
 cdninstagram.com
+interngraph.prod.scgraph.facebook.com
+interngraph.staging.scgraph.facebook.com
 manifold.facebook.net
+prod.scgraph.facebook.com
 silfra.facebook.net
+staging.scgraph.facebook.com
 wt.whatsapp.com
