@@ -1,4 +1,5 @@
 cdninstagram.com
+extern-silfra.facebook.net
 interngraph.prod.scgraph.facebook.com
 interngraph.staging.scgraph.facebook.com
 manifold.facebook.net
