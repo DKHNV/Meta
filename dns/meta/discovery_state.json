@@ -4,55 +4,55 @@
       "cdninstagram.com": {
         "after": 19019926281,
         "caught_up": true,
-        "last_poll": "2026-12-29T11:31:15Z"
+        "last_poll": "2026-12-29T21:54:06Z"
       },
       "facebook.com": {
         "after": 19230531661,
         "caught_up": true,
-        "last_poll": "2026-12-29T11:31:15Z"
+        "last_poll": "2026-12-29T21:54:06Z"
       },
       "facebook.net": {
         "after": 19312579113,
-        "caught_up": false,
-        "last_poll": "2026-12-29T11:31:15Z"
+        "caught_up": true,
+        "last_poll": "2026-12-29T21:54:06Z"
       },
       "fbcdn.com": {
         "after": null,
         "caught_up": true,
-        "last_poll": "2026-12-29T11:31:15Z"
+        "last_poll": "2026-12-29T21:54:06Z"
       },
       "fbcdn.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-29T11:31:15Z"
+        "last_poll": "2026-12-29T21:54:06Z"
       },
       "fbsbx.com": {
         "after": 19172273259,
         "caught_up": true,
-        "last_poll": "2026-12-29T11:31:15Z"
+        "last_poll": "2026-12-29T21:54:06Z"
       },
       "instagram.com": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-29T11:31:15Z"
+        "last_poll": "2026-12-29T21:54:06Z"
       },
       "wa.me": {
         "after": 19090096823,
         "caught_up": true,
-        "last_poll": "2026-12-29T11:31:15Z"
+        "last_poll": "2026-12-29T21:54:06Z"
       },
       "whatsapp.com": {
         "after": 19312506167,
-        "caught_up": false,
-        "last_poll": "2026-12-29T11:31:15Z"
+        "caught_up": true,
+        "last_poll": "2026-12-29T21:54:06Z"
       },
       "whatsapp.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-29T11:31:15Z"
+        "last_poll": "2026-12-29T21:54:06Z"
       }
     }
   },
-  "updated_at": "2026-12-29T11:31:15Z",
+  "updated_at": "2026-12-29T21:54:06Z",
   "version": 2
 }
