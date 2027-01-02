@@ -2,57 +2,57 @@
   "sources": {
     "certspotter": {
       "cdninstagram.com": {
-        "after": 19019926281,
-        "caught_up": true,
-        "last_poll": "2027-01-01T21:47:24Z"
+        "after": 19410344989,
+        "caught_up": false,
+        "last_poll": "2027-01-02T10:44:36Z"
       },
       "facebook.com": {
-        "after": 19230531661,
-        "caught_up": true,
-        "last_poll": "2027-01-01T21:47:24Z"
+        "after": 19410986949,
+        "caught_up": false,
+        "last_poll": "2027-01-02T10:44:36Z"
       },
       "facebook.net": {
-        "after": 19385102050,
-        "caught_up": true,
-        "last_poll": "2027-01-01T21:47:24Z"
+        "after": 19411001427,
+        "caught_up": false,
+        "last_poll": "2027-01-02T10:44:36Z"
       },
       "fbcdn.com": {
         "after": null,
         "caught_up": true,
-        "last_poll": "2027-01-01T21:47:24Z"
+        "last_poll": "2027-01-02T10:44:36Z"
       },
       "fbcdn.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2027-01-01T21:47:24Z"
+        "last_poll": "2027-01-02T10:44:36Z"
       },
       "fbsbx.com": {
-        "after": 19172273259,
-        "caught_up": true,
-        "last_poll": "2027-01-01T21:47:24Z"
+        "after": 19411047703,
+        "caught_up": false,
+        "last_poll": "2027-01-02T10:44:36Z"
       },
       "instagram.com": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2027-01-01T21:47:24Z"
+        "last_poll": "2027-01-02T10:44:36Z"
       },
       "wa.me": {
-        "after": 19090096823,
-        "caught_up": true,
-        "last_poll": "2027-01-01T21:47:24Z"
+        "after": 19410356089,
+        "caught_up": false,
+        "last_poll": "2027-01-02T10:44:36Z"
       },
       "whatsapp.com": {
-        "after": 19385065995,
-        "caught_up": true,
-        "last_poll": "2027-01-01T21:47:24Z"
+        "after": 19410903073,
+        "caught_up": false,
+        "last_poll": "2027-01-02T10:44:36Z"
       },
       "whatsapp.net": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2027-01-01T21:47:24Z"
+        "last_poll": "2027-01-02T10:44:36Z"
       }
     }
   },
-  "updated_at": "2027-01-01T21:47:24Z",
+  "updated_at": "2027-01-02T10:44:36Z",
   "version": 2
 }
